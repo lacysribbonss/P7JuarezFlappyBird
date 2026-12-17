@@ -46,10 +46,16 @@ public class Bird : MonoBehaviour
 
     void OnCollisionEnter2D()
     {
+        //if the bird collides with an onnject set the bird to dead 
+
         //Set the bird to dead 
         isDead = true;
         //Play the die animation
         anim.SetTrigger("die");
+        //Call the BirdDied function of the GameControl script
+        GameControl.instance.BirdDied();
+
+
 
 
 

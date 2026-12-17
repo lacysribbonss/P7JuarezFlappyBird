@@ -227,6 +227,9 @@ GameObject:
   m_Component:
   - component: {fileID: 340285993}
   - component: {fileID: 340285992}
+  - component: {fileID: 340285995}
+  - component: {fileID: 340285994}
+  - component: {fileID: 340285996}
   m_Layer: 0
   m_Name: SkyBackground
   m_TagString: Untagged
@@ -301,6 +304,59 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1778713347}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &340285994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 340285991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 217b0a12cbbe2854380b5a8d5845af9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  upForce: 200
+--- !u!114 &340285995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 340285991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 217b0a12cbbe2854380b5a8d5845af9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  upForce: 200
+--- !u!50 &340285996
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 340285991}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &613722225
 GameObject:
   m_ObjectHideFlags: 0
@@ -604,6 +660,8 @@ GameObject:
   - component: {fileID: 1056693717}
   - component: {fileID: 1056693716}
   - component: {fileID: 1056693715}
+  - component: {fileID: 1056693719}
+  - component: {fileID: 1056693720}
   m_Layer: 0
   m_Name: Ground (1)
   m_TagString: Untagged
@@ -751,6 +809,30 @@ Transform:
   - {fileID: 1399609649}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1056693719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056693714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85dd47bc6c6d4e348b83632d67d9a01d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1056693720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056693714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dceef8a887acc646886a3f2c9be6485, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1133177141
 GameObject:
   m_ObjectHideFlags: 0
@@ -1151,6 +1233,8 @@ GameObject:
   - component: {fileID: 1778713346}
   - component: {fileID: 1778713349}
   - component: {fileID: 1778713348}
+  - component: {fileID: 1778713350}
+  - component: {fileID: 1778713351}
   m_Layer: 0
   m_Name: Ground
   m_TagString: Untagged
@@ -1298,6 +1382,30 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 20.48, y: 2.37232}
   m_EdgeRadius: 0
+--- !u!114 &1778713350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778713345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85dd47bc6c6d4e348b83632d67d9a01d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1778713351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778713345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dceef8a887acc646886a3f2c9be6485, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1826349665
 GameObject:
   m_ObjectHideFlags: 0
@@ -1327,6 +1435,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db2f272a3e1a8d0408cded374e5f2df8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  gameOverText: {fileID: 895110955}
+  gameOver: 0
+  scrollSpeed: -1.5
 --- !u!4 &1826349667
 Transform:
   m_ObjectHideFlags: 0

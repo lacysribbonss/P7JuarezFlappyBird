@@ -1,17 +1,21 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement; 
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class GameControl : MonoBehaviour
 {
     //Creating the variables I need for this script 
     public GameObject gameOverText;
     public bool gameOver = false; 
-
     public static GameControl instance;
-
     public float scrollSpeed = -1.5f;
+    private float score = 0;
+    public Text scoreText;
+    //create two variables for the audio clips for scoring
+    public AudioClip scoreSound;
+    AudioSource audioSource;    
 
     //Awake is called before the start function
 
@@ -37,7 +41,7 @@ public class GameControl : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        audioSource = GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -49,6 +53,18 @@ public class GameControl : MonoBehaviour
             //Reload the current scene
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
+    }
+
+    public void BirdScored()
+    {
+        //Check if the game is over, if so, do not allow the player to score
+        if (gameOver)
+            return;
+        //if the game is not over, increase the score by 1
+        score++;
+        scoreText.text = "Score: " + score.ToString();
+        //Play the score sound
+        audioSource.PlayOneShot(scoreSound);
     }
 
     public void BirdDied()

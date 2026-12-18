@@ -43,7 +43,7 @@ public class Bird : MonoBehaviour
                 rb2d.AddForce(new Vector2(0, upForce));
                 //Play the flap animation 
                 anim.SetTrigger("flap");
-                //Play the flap sound
+               //Play the flap sound
                 PlaySound(flap);
             }
         }
